@@ -1,5 +1,11 @@
 # TP 1 — Accès à distance avec VNC
 
+Réalisé par : Gana Diop et Awa War
+Classe : L3 GLSI A
+
+
+
+
 [← Accueil du projet](../README.md) · [Liste des commandes](commandes.md) · [TP noVNC →](../02-noVNC/README.md)
 
 ## 1. Présentation
